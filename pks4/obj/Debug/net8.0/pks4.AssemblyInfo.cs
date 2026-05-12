@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("pks4")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+601e7c30da2c9d997f4a204c7d13ce316888ce8f")]
 [assembly: System.Reflection.AssemblyProductAttribute("pks4")]
 [assembly: System.Reflection.AssemblyTitleAttribute("pks4")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
